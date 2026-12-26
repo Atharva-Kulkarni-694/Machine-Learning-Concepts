@@ -7,7 +7,7 @@ This repo is a curated collection of essential machine learning algorithms, conc
 - 💡 **Includes:** Well-explained concepts, step-by-step code, and mathematical intuition  
 - 📝 **Languages Used:** Python (primarily using libraries like NumPy, Pandas, Scikit-Learn, Matplotlib)  
 - 🔍 **Focus Areas:** Supervised Learning, Unsupervised Learning, Model Evaluation, Feature Engineering, and more  
-- ✅ **Purpose:** To understand ML algorithms from scratch and build reusable solutions
+- ✅ **Purpose:** To understand ML algorithms from scratch and build reusable solutions , with proper logic building.
 
 ## 🛠️ How to Use
 - Explore different machine learning topics organized in folders
